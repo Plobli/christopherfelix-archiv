@@ -1,0 +1,125 @@
+/* Schlichtes Stylesheet für die archivierte Version von Christopher Felix' Papablog.
+   Das Original-Theme (Zuki) ist im Web-Archiv nicht mehr vorhanden. */
+:root {
+  --text: #2a2a2a;
+  --muted: #777;
+  --accent: #1f9e8b;
+  --line: #e6e1da;
+  --bg: #fdfcfa;
+}
+* { box-sizing: border-box; }
+html { font-size: 18px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  line-height: 1.7;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+img { max-width: 100%; height: auto; }
+h1, h2, h3, h4 { line-height: 1.25; font-weight: 600; }
+
+#container { max-width: 860px; margin: 0 auto; padding: 0 1.2rem; }
+
+/* Kopf */
+#masthead { padding: 1.5rem 0 0; text-align: center; }
+#site-header img { display: block; margin: 0 auto; }
+#site-title h1 {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);
+}
+.site-description { margin: .3rem 0 1rem; font-size: .9rem; font-weight: 400; color: var(--muted); font-style: italic; }
+#mobile-menu-wrap { display: block !important; }
+#site-nav ul { list-style: none; margin: 0; padding: .7rem 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem 1.4rem; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+#site-nav a { font: 600 .72rem/1 -apple-system, "Helvetica Neue", Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--text); }
+#site-nav a:hover { color: var(--accent); text-decoration: none; }
+.archive-details { margin: .8rem 0 0; text-align: left; font-size: .8rem; font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; }
+.archive-details summary { cursor: pointer; text-align: center; color: var(--muted); }
+.archive-details ul { list-style: none; padding: 0; margin: 0 0 1rem; }
+.archive-menu-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem 2rem; padding: 1rem 0; }
+.archive-menu-title { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 .4rem; }
+.list-authors, .archive-menu-tags { display: none; }
+
+/* Inhalt */
+#main-wrap { padding-bottom: 2rem; }
+#primary { padding: 1.8rem 0; }
+.archive-header { margin-bottom: 1.5rem; border-bottom: 1px solid var(--line); }
+.archive-title { font-size: 1rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; margin: 0 0 .6rem; }
+article.post, article.page { margin: 0 0 3rem; padding-bottom: 2.5rem; border-bottom: 1px solid var(--line); }
+.entry-thumbnail { margin: 0 0 1rem; }
+.entry-thumbnail img, .wp-post-image { display: block; width: 100%; height: auto; border-radius: 3px; }
+.entry-header { margin-bottom: 1rem; }
+.entry-title { margin: .2rem 0 .4rem; font-size: 1.9rem; }
+.entry-title a { color: var(--text); }
+.entry-title a:hover { color: var(--accent); text-decoration: none; }
+.entry-cats, .entry-date, .entry-author, .entry-comments, .entry-details, .entry-meta {
+  display: inline-block; margin-right: .9rem; font: .72rem/1.6 -apple-system, "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: .04em; text-transform: uppercase; color: var(--muted);
+}
+.entry-content p, .entry-summary p { margin: 0 0 1.1em; }
+.entry-content h2 { font-size: 1.45rem; margin: 2rem 0 .6rem; }
+.entry-content h3 { font-size: 1.2rem; margin: 1.6rem 0 .5rem; }
+.entry-content ul, .entry-content ol { padding-left: 1.4rem; margin: 0 0 1.1em; }
+.entry-content blockquote { margin: 1.4rem 0; padding: .2rem 0 .2rem 1.2rem; border-left: 3px solid var(--accent); color: #555; font-style: italic; }
+.entry-content img { border-radius: 2px; }
+.entry-content iframe, .entry-content video { max-width: 100%; }
+.alignleft { float: left; margin: .3rem 1.2rem .8rem 0; }
+.alignright { float: right; margin: .3rem 0 .8rem 1.2rem; }
+.aligncenter { display: block; margin: 1rem auto; }
+.wp-caption { max-width: 100%; }
+.wp-caption-text, figcaption { font-size: .8rem; color: var(--muted); text-align: center; }
+figure { margin: 1.2rem 0; }
+.entry-content::after, .cf::after { content: ""; display: table; clear: both; }
+.more-link, .read-more { font: 600 .75rem -apple-system, "Helvetica Neue", Arial, sans-serif; text-transform: uppercase; letter-spacing: .08em; }
+.entry-footer, .entry-tags { font-size: .8rem; color: var(--muted); font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; }
+
+/* Blättern */
+.pagination, .nav-links, .navigation, .post-navigation, .paging-navigation {
+  display: flex; justify-content: space-between; gap: 1rem; margin: 1rem 0 0;
+  font: 600 .78rem -apple-system, "Helvetica Neue", Arial, sans-serif; text-transform: uppercase; letter-spacing: .06em;
+}
+
+/* Kommentare */
+.comments-area { margin-top: 2.5rem; }
+.comments-title { font-size: 1.2rem; }
+.commentlist, .commentlist ol, .children { list-style: none; padding-left: 0; margin: 0; }
+.children { padding-left: 1.6rem; border-left: 2px solid var(--line); margin-left: .4rem; }
+.comment { padding: 1rem 0; border-bottom: 1px solid var(--line); font-size: .9rem; }
+.comment-author { font-weight: 600; }
+.comment-author .says { display: none; }
+.comment-meta { list-style: none; margin: 0; padding: 0; font: .72rem -apple-system, "Helvetica Neue", Arial, sans-serif; color: var(--muted); }
+.comment-meta a { color: var(--muted); }
+.comment-text p { margin: .5rem 0; }
+.comment-avatar { display: none; }
+
+/* Fuß */
+#footerwidgets-wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1.5rem 2.5rem; padding: 2rem 0; border-top: 1px solid var(--line); font-size: .85rem; font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; }
+.widget { margin-bottom: 1rem; }
+.widget-title { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 .5rem; }
+.widget ul { list-style: none; padding: 0; margin: 0; }
+.widget li { margin-bottom: .45rem; line-height: 1.45; }
+#colophon { padding: 1.2rem 0 2.5rem; border-top: 1px solid var(--line); text-align: center; font: .75rem/1.6 -apple-system, "Helvetica Neue", Arial, sans-serif; color: var(--muted); }
+#colophon .site-description { display: none; }
+.credit { list-style: none; margin: 0; padding: 0; }
+.credit li { display: inline-block; margin: 0 .6rem; }
+.wp-credit { display: none !important; }
+
+@media (max-width: 600px) {
+  html { font-size: 17px; }
+  .entry-title { font-size: 1.5rem; }
+  .alignleft, .alignright { float: none; display: block; margin: 1rem auto; }
+}
+
+/* Logo-Grafik ist nicht archiviert: Titel als Text */
+#site-title.no-logo h1 { position: static; width: auto; height: auto; overflow: visible; clip: auto; margin: 0; font-size: 2.3rem; }
+#site-title.no-logo h1 a { color: var(--text); }
+#site-title.no-logo h1 a:hover { color: var(--accent); text-decoration: none; }
+
+/* Pagination */
+.pager { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 1.2rem 0; font: 600 .78rem -apple-system, "Helvetica Neue", Arial, sans-serif; }
+.pager .off { color: #bbb; }
+.pg-nums { display: flex; flex-wrap: wrap; justify-content: center; gap: .2rem .7rem; }
+.pg-nums .current { color: var(--text); border-bottom: 2px solid var(--accent); }
+.more { font: .75rem -apple-system, "Helvetica Neue", Arial, sans-serif; text-transform: uppercase; letter-spacing: .06em; }
+.reader .entry-date { margin-right: .9rem; }
